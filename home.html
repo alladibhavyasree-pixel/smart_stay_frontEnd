@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStay Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">SmartStay</div>
+      <nav class="main-nav">
+        <a href="index.html">Landing</a>
+        <a href="home.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-btn">Login</a>
+        <a href="signup.html" class="nav-btn nav-signup">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" style="padding-top:4rem;">
+      <p style="text-transform:uppercase; letter-spacing:2px; color:#4b648d;">Dashboard</p>
+      <h1>Welcome back, <span id="user-greeting">Guest</span> 👋</h1>
+      <p>Here’s a snapshot of your properties and guests today.</p>
+    </section>
+
+    <section class="features container">
+      <h2 class="section-title">Today’s Highlights</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <div class="emoji">📅</div>
+          <h3>Upcoming check-ins</h3>
+          <p>8 guests arriving in the next 24 hours. Confirm welcome notes and transport.</p>
+        </article>
+        <article class="info-card">
+          <div class="emoji">💬</div>
+          <h3>Open conversations</h3>
+          <p>3 guest chats awaiting reply. Average response time 5 mins.</p>
+        </article>
+        <article class="info-card">
+          <div class="emoji">💰</div>
+          <h3>Revenue forecast</h3>
+          <p>$24.3k projected for this week with 87% occupancy across units.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container features">
+      <h2 class="section-title">Quick actions</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>New reservation</h3>
+          <p>Create a manual booking, assign a room, and send confirmation.</p>
+          <a class="cta-btn ghost" href="#">Create booking</a>
+        </article>
+        <article class="info-card">
+          <h3>Broadcast message</h3>
+          <p>Send arrival info, Wi-Fi instructions, or promotions to upcoming guests.</p>
+          <a class="cta-btn ghost" href="#">Compose message</a>
+        </article>
+        <article class="info-card">
+          <h3>View reports</h3>
+          <p>Download performance summaries and export data with one click.</p>
+          <a class="cta-btn ghost" href="#">View insights</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 SmartStay. All rights reserved.
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+

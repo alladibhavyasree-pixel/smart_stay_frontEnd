@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | SmartStay</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">SmartStay</div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-btn">Login</a>
+        <a href="signup.html" class="nav-btn nav-signup">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <h1>Create your SmartStay account</h1>
+      <p>Set up your workspace, invite teammates, and start delivering seamless guest experiences.</p>
+    </section>
+
+    <section class="container form-wrapper">
+      <form id="signup-form" class="form-card" method="post" action="#">
+        <div class="input-group">
+          <label for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" name="fullName" placeholder="Jamie Lee" autocomplete="name" required>
+        </div>
+        <div class="input-group">
+          <label for="signup-email">Business Email</label>
+          <input type="email" id="signup-email" name="email" placeholder="you@yourhotel.com" autocomplete="email" required>
+        </div>
+        <div class="input-group">
+          <label for="signup-company">Property / Company</label>
+          <input type="text" id="signup-company" name="company" placeholder="The Vista Suites" required>
+        </div>
+        <div class="input-group">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" name="password" placeholder="Create a strong password" autocomplete="new-password" required>
+        </div>
+        <div class="input-group">
+          <label for="signup-plan">Select Plan</label>
+          <select id="signup-plan" name="plan">
+            <option value="starter">Starter (up to 20 units)</option>
+            <option value="growth">Growth (up to 80 units)</option>
+            <option value="enterprise">Enterprise (80+ units)</option>
+          </select>
+        </div>
+        <button class="cta-btn" type="submit">Create account</button>
+        <p class="helper-link">Already using SmartStay? <a href="login.html">Login</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 SmartStay. All rights reserved.
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
